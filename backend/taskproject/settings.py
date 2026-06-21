@@ -8,8 +8,13 @@ import os
 from pathlib import Path
 
 import dj_database_url
+from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+
+# Load environment variables from backend/.env for local development.
+# In production (Vercel), real environment variables take precedence.
+load_dotenv(BASE_DIR / ".env")
 
 # --- Core security ---------------------------------------------------------
 SECRET_KEY = os.environ.get(
