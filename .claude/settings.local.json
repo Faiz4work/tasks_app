@@ -19,7 +19,11 @@
       "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" https://tasks-app-drab.vercel.app/assets/index-CDvZyhbP.js)",
       "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" https://tasks-app-drab.vercel.app/api/)",
       "Bash(curl -s -w \"\\\\nHTTP %{http_code}\\\\n\" https://tasks-app-drab.vercel.app/api/tasks/)",
-      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" https://tasks-app-drab.vercel.app/frontend/assets/index-CDvZyhbP.js)"
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" https://tasks-app-drab.vercel.app/frontend/assets/index-CDvZyhbP.js)",
+      "Bash(curl -s \"https://api.open-meteo.com/v1/forecast?latitude=51.5072&longitude=-0.1276&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=auto&forecast_days=7\")",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('current:', d.get\\('current'\\)\\); print\\('daily.time len:', len\\(d['daily']['time']\\)\\); print\\('sunrise[0]:', d['daily']['sunrise'][0]\\); print\\('precip:', d['daily']['precipitation_probability_max'][:3]\\)\")",
+      "Bash(curl -s \"https://geocoding-api.open-meteo.com/v1/search?name=Karachi&count=2&language=en&format=json\")",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); r=d['results'][0]; print\\({k:r.get\\(k\\) for k in \\('name','country','admin1','latitude','longitude','id'\\)}\\)\")"
     ]
   }
 }
