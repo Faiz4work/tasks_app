@@ -1,0 +1,5 @@
+GitHub: https://github.com/Faiz4work/tasks_app
+Live application link: https://tasks-app-drab.vercel.app/
+
+setup instructions are defined in GitHub README. you can see that by visiting the repo.
+other things provided separately.
